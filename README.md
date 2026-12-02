@@ -20,3 +20,6 @@
 
 ##
 <sup>1</sup>kana translation uses [this e2k project](https://github.com/Patchethium/e2k/blob/master/README.md)
+
+###project ideas:
+- file transfer app for DS to PC/Phone using localSend as base concept - sends files between DS[DS family devices] to a separate device if on same network
